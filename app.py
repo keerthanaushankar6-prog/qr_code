@@ -13,7 +13,7 @@ if st.button("Generatr QR"):
     st.image(img,caption="Generated QR Code")
 
     with open("qr.png", "rb") as f:
-      st.download_button("Download qr",f,file_name=("qr.png")
+      st.download_button("Download qr",f,file_name="qr.png")
   else:    
       st.warning("Please enter some text")
       
